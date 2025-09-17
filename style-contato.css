@@ -1,0 +1,207 @@
+:root {
+  --bg-b:#4f64;
+  --principalBorder-main:rgb(135, 190, 130);
+  --principal-main:rgb(142, 201, 142);
+  --bordaBotao-header:rgb(142, 201, 142);
+  --logoBorder-header:rgba(0, 0, 0, 0.300);
+  --corBorder-header:rgba(0, 0, 0, 0.836);
+  --corBackground-header:#2f2f2f;
+  --branco-cor:white;
+  --corSections-section:#2E8B57;
+  --botaoSiteEspecifico-header:#4EEF9F;
+  --px-borda:1px;
+
+}
+
+body.escuro {
+  --bg-b:rgb(46, 46, 46);
+  --principalBorder-main:rgba(255, 255, 255, 0.836);
+  --principal-main: trasparent;
+  --bordaBotao-header:rgb(253, 147, 147);
+  --logoBorder-header:rgba(255, 255, 255, 0.836);
+  --corBorder-header:rgba(255, 255, 255, 0.836);
+  --corBackground-header:#2f2f2f;
+  --branco-cor:white;
+  --corSections-section:#9c9c9c;
+  --botaoSiteEspecifico-header:rgb(253, 147, 147);
+  --px-borda:2px;
+}
+
+body {
+    background:#4f64;
+    margin-top: 10px;
+    margin-left:0px;
+}
+
+#contato {
+    color:white;
+    width: 99.25%;
+    height: 650px;
+    margin-left:8px;
+    float: left;
+    border: solid rgb(135, 190, 130) 3px;
+    box-shadow: 5px 10px 10px rgba(0, 0, 0, 0.300);
+    display: flex;
+    flex-direction: column;
+    border-radius:10px;
+    text-align: center;
+    background: rgb(135, 190, 130);
+}
+.containerlogo {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.containerMenu {
+  display: flex;
+  align-items: center;
+}
+
+.botao {
+  position: relative;
+  left: 80px;
+}
+
+.fundoBotao {
+  height: 38px;
+  width: 90px;
+  position: absolute;
+  border-radius: 20px;
+  background: aqua;
+  transition: 0.3s;
+}
+.fundoBotao.tran {
+  background: blue;
+}
+
+.fundoBotao .bolinhaBotao{
+  height: 35px;
+  width: 35px;
+  top:2px;
+  left: 3px;
+  border-radius: 200px;
+  position: relative;
+  content: "";
+  background:green;
+  transition: 0.3s;
+}
+
+.bolinhaBotao.tran {
+  background: gray;
+  left: 50px;
+}
+
+.logo {
+  width:95px;
+  height: 95px;
+  flex:0 0 100px;
+  border: solid var(--logoBorder-header) var(--px-borda);
+  border-radius: 10px;
+  text-align: right;
+  background-image:url('Fronte-teste.png');
+  background-size: 100% 100%;
+  background-position: center center;
+  left: 20px;
+  position: relative;
+}
+
+header {
+  margin-left: 8px;
+  height: 77px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  Border: solid rgba(0, 0, 0, 0.836) 3px;
+  box-shadow: 5px 10px 10px rgba(0, 0, 0, 0.300);
+  border-radius: 10px;
+  background: #2f2f2f;
+}
+
+#sec-contato {
+  display: flex;
+  justify-content: center;
+}
+
+#sec1-contato {
+  color:white;
+  width: 90%;
+  height: 540px;
+  margin: 10px;
+  border: solid #2E8B57;
+  border-radius: 10px ;
+  text-align: left;
+  background: #2E8B57;
+}
+
+footer {
+  float: left;
+  height: 200px;
+  border: solid rgba(0, 0, 0, 0.836) 3px;
+  margin-top: 30px;
+  border-radius: 0px;
+  text-align: center;
+  width: 100%;
+  background: #2f2f2f;
+}
+
+li {
+  display: inline-block;
+    margin-left: 5vw;
+}
+li > a:hover {
+    border: solid  rgb(142, 201, 142) 3px;    
+}
+li > a {
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 30px;
+    transition: 0.6s;
+    font-size: 25px;
+    color:white;
+    border: solid transparent 3px;
+    transition: all 0.3s ease;
+}
+li > .contato_a {
+  color: #4EEF9F;
+}
+
+.cabe{
+    color: var(--branco-cor);
+    text-align: left;
+    position: relative;
+    left:50px;
+    font-size: 30px;
+    top:0px;
+}
+
+.roda{
+  color: white;
+}
+.menu ul {
+  list-style: none;
+  display: flex;
+  margin-inline: 20px;
+  justify-content: right;
+}
+
+/* Para telas menores */
+@media (max-width: 800px) {
+  .menu ul {
+    flex-direction: column; /* Empilha os itens verticalmente em telas pequenas */
+    align-items: center; /* Centraliza os itens */
+  }
+  
+
+  
+
+}
+/* 
+#f0f0f0 (branco creme)
+#2E8B57 (verde musgo)
+#ddd (branco creme)
+#333 (preto acinzentado)
+#121212 #F9F9F9 #FFD700 #4CAF50 #333333 #FF7043
+
+
+*/
